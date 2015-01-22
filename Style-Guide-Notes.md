@@ -1,5 +1,6 @@
 If we're following the official airbnb style guide, here are a few things they do differently than I have been: 
 
+
 Name your functions. This is helpful for stack traces.
 
 // bad
@@ -11,6 +12,7 @@ var log = function(msg) {
 var log = function log(msg) {
   console.log(msg);
 };
+
 
 
 When saving a reference to this use _this.
@@ -39,6 +41,7 @@ function() {
   };
 }
 
+
 Booleans:
 
 var age = 0;
@@ -51,6 +54,7 @@ var hasAge = Boolean(age);
 
 // good
 var hasAge = !!age;
+
 
 
 When attaching data payloads to events (whether DOM events or something more proprietary like Backbone events), pass a hash instead of a raw value. This allows a subsequent contributor to add more data to the event payload without finding and updating every handler for the event. For example, instead of:
