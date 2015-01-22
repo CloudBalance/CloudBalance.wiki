@@ -2,7 +2,12 @@ Upload files directly to CloudBalance. We will automatically distribute these fi
 
 You can mark some files as doubly important- we'll put those in two different services. 
 
-You can mark some files as available for sharing- we'll make sure they're on a large service with lots of available storage space, and keep it there so that your sharing links always work. 
+You access everything through our interface, so you don't need to learn many different interfaces to access your documents. 
 
-We can even give you our own link (rather than a link to the dropbox file directly), that will follow these files no matter which cloud storage service we shift the files to. 
+When you share files, we keep track of that for you automatically, and you will continue to access it through our system, rather than needing to go to dropbox or amazon cloud drive directly. This allows you to share larger and larger folders. 
 
+Benefits: 
+1. Important documents are backed up in multiple places
+2. We can encrypt all documents for you? 
+3. We handle all the balancing and storage optimization automatically. Photos go into the service that stores photos for free, etc. 
+4. You never need to worry about running out of storage space
