@@ -5,3 +5,4 @@
 5. nodemon app.js from the server folder
 6. copy all the certification files into secrets
 7. manually copy the bower_components folder into dist- can we just have them run bower install from the dist folder instead? 
+8. possibly rerun gulp every time you change a react file?
