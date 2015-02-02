@@ -1,11 +1,11 @@
 Welcome to the CloudBalance wiki!
 
-See the links on the righthand side of the page for information about: 
+Please visit
 
-* Build Process
-* Dropbox API
-* Google Drive API
-* Longterm Product Vision
-* MVP Product Vision
-* Server
-* Style Guide Notes
+* [[Build Process|Build Process]]
+* [[Dropbox API|Dropbox API]]
+* [[Google Drive API|Google Drive API]]
+* [[Longterm Product Vision|Longterm Product Vision]]
+* [[MVP Product Vision|MVP Product Vision]]
+* [[Server|Server]]
+* [[Style Guide Notes|Style Guide Notes]]
