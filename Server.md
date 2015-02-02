@@ -21,15 +21,15 @@ and two files:
 
 The **Account** folder contains code that handles local authorization. 
 
-The routers in this folder handle all urls going to */auth/**.
+The routers in this folder handle all urls going to __*/auth/**__.
 
-Currently, the only routing it handles is */account/login*, which then redirects to */auth/drive*
+Currently, the only routing it handles is __*/account/login*__, which then redirects to __*/auth/drive*__
 
 ####<a name="api"></a>API
 
 The **API** folder contains the code that the browser client uses to interact with the server.
 
-The router in this folder handles all urls going to */api/**.
+The router in this folder handles all urls going to __*/api/**__.
 
 For more information, go to a more specific wiki.
 
@@ -41,7 +41,7 @@ List of 3rd party APIs:
 
 The **Auth** folder contains code for handling authentication with the 3rd party APIs, such as Dropbox and Google Drive. This code is responsible for retrieving and storing authorization codes and access tokens from the 3rd parties. 
 
-The router in this folder handles all urls going to */auth/**.
+The router in this folder handles all urls going to __*/auth/**__.
 
 For more information, go to the [[Authorization|Authorization Flow]] wiki.
 
@@ -53,7 +53,7 @@ This code is required by the [API](#api) router for use with the client-server a
 
 ####<a name="secrets"></a>Secrets
 
-The **Secrets** folder contains any keys and certs used by the server. Currently it should contain a *key.pem* and *cert.pem* file, which are used to serve up the web app over https.
+The **Secrets** folder contains any keys and certs used by the server. Currently it should contain a __*key.pem*__ and __*cert.pem*__ file, which are used to serve up the web app over https.
 
 ####<a name="appjs"></a>App.js
 
