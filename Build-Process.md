@@ -17,8 +17,8 @@
    - drive.secret
    - dropbox.secret
 
-6. ```nodemon app.js``` from the **server** folder
+6. manually copy the ```bower_components``` folder into **dist**
 
-7. manually copy the ```bower_components``` folder into **dist**
+7. ```nodemon app.js``` from the **server** folder
 
 8. access the server locally through ```https://localhost:8000```. The "https" part of this is very important, since everything is served over https!
