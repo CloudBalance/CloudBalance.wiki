@@ -35,7 +35,7 @@ For more information, go to a more specific wiki.
 
 List of 3rd party APIs:
  + [[Dropbox API|Dropbox API]]
- + [[Drive API|DriveAPI]]
+ + [[Google Drive API|Google Drive API]]
 
 ####<a name="auth"></a>Auth
 
