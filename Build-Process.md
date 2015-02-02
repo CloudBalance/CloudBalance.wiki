@@ -2,8 +2,8 @@
 2. ```npm install``` from the root directory
 3. ```bower install``` from the public directory
 4. ```gulp``` from the root directory, then ```gulp watch```
-5. ```nodemon app.js``` from the server folder
-6. copy all the certification files into secrets
+5. copy all the certification files into secrets
+6. ```nodemon app.js``` from the server folder
 7. manually copy the ```bower_components``` folder into ```dist```
 8. access the server locally through ```https://localhost:8000```. The "https" part of this is very important, since everything is served over https!
 
