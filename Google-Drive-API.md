@@ -58,18 +58,18 @@ driveRouter.get('/callback', function(req, res){
 Now that the access token has been stored securely, making requests to the google api is easy as pie!
 
 In order to use the [google API methods](https://github.com/google/google-api-nodejs-client/blob/master/apis/drive/v2.js) you will need to configure a few things:
-1. Require the google-api and OAuth2Client
+* Require the google-api and OAuth2Client
 ```javascript
 var google = require('googleapis');
 var OAuth2 = google.auth.OAuth2;
 var oauth2Client = new OAuth2(secrets.CLIENT_ID, secrets.CLIENT_SECRET, secrets.REDIRECT_URL);
 ```
-2. Create the drive service client and configure it to use the OAuth2 Client for authorization
+* Create the drive service client and configure it to use the OAuth2 Client for authorization
 ```javascript 
 var drive = google.drive('v2');
 google.options({ auth: oauth2Client });
 ```
-3. Lastly, set the credentials of the OAuth2 Client to make valid Google API requests
+* Lastly, set the credentials of the OAuth2 Client to make valid Google API requests
 ```javascript
 oauth2Client.setCredentials({
   access_token: accessToken
