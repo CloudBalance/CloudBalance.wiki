@@ -1,6 +1,61 @@
-####Overview####
+###Overview
 
 The server is built using express 4.0. Routing is handled using express routers.
 
-####Server Structure####
+Run the server by executing the command `node app.js` in the **server** directory.
+
+###Server Structure
+
+The server directory contains five main folders:
+ + [account](#account)
+ + [api](#api)
+ + [auth](#auth)
+ + [externalAPI](#externalAPI)
+ + [secrets](#secrets)
+
+and two files:
+ + [app.js](#appjs)
+ + [app-config.js](#appconfigjs)
+
+####<a name="account"></a>Account
+
+The **Account** folder contains code that handles local authorization. 
+
+The routers in this folder handle all urls going to */auth/**.
+
+Currently, the only routing it handles is */account/login*, which then redirects to */auth/drive*
+
+####<a name="api"></a>API
+
+The **API** folder contains the code that the browser client uses to interact with the server.
+
+The router in this folder handles all urls going to */api/**.
+
+For more information, go to the [[API|API]] wiki.
+
+####<a name="auth"></a>Auth
+
+The **Auth** folder contains code for handling authentication with the 3rd party APIs, such as Dropbox and Google Drive. This code is responsible for retrieving and storing authorization codes and access tokens from the 3rd parties. 
+
+The router in this folder handles all urls going to */auth/**.
+
+For more information, go to the [[Auth|Auth]] wiki.
+
+####<a name="externalAPI"></a>ExternalAPI
+
+The **ExternalAPI** contains code to abstract the 3rd party API requests. It may be possible to replace these files with pre-built 3rd party libraries, but any time you want to execute requests to the resource providers, put your code in here.
+
+This code is required by the [API](#api) router for use with the client-server api routing.
+
+####<a name="secrets"></a>Secrets
+
+The **Secrets** folder contains any keys and certs used by the server. Currently it should contain a *key.pem* and *cert.pem* file, which are used to serve up the web app over https.
+
+####<a name="appjs"></a>App.js
+
+This file starts the server. It's pretty much boilerplate code. Uninteresting. If you want to change the port number, this is the file to do so.
+
+####<a name="appconfigjs"></a>App-config.js
+
+This is the root express request handler function. All requests to the server are directed through here.
 
