@@ -8,10 +8,10 @@
 8. access the server through https://localhost:8000. The https part of this is very important!
 
 List of files in server/secrets folder:
-cert.pem
-key.pem
+ - cert.pem
+ - key.pem
 
 List of files in server/auth/secrets folder:
-jwt.secret
-drive.secret
-dropbox.secret
+ - jwt.secret
+ - drive.secret
+ - dropbox.secret
