@@ -31,7 +31,11 @@ The **API** folder contains the code that the browser client uses to interact wi
 
 The router in this folder handles all urls going to */api/**.
 
-For more information, go to the [[API|API]] wiki.
+For more information, go to a more specific wiki.
+
+List of 3rd party APIs:
+ + [[Dropbox API|Dropbox API]]
+ + [[Drive API|DriveAPI]]
 
 ####<a name="auth"></a>Auth
 
