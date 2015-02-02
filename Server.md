@@ -43,7 +43,7 @@ The **Auth** folder contains code for handling authentication with the 3rd party
 
 The router in this folder handles all urls going to */auth/**.
 
-For more information, go to the [[Auth|Auth]] wiki.
+For more information, go to the [[Authorization|Authorization Flow]] wiki.
 
 ####<a name="externalAPI"></a>ExternalAPI
 
