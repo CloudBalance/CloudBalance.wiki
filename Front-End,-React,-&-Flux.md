@@ -1,5 +1,13 @@
 So check it.  Here are the basics, where you should being if you were to take up this project whether you have a background in React/Flux or not.
 
+# Front End Architecture
+
+If you haven't done anything with React before, skip this section for now. Come back after going through some of the tutorial materials below. Here are a few basic explanations about the front end of our app that should be helpful.
+
+State for the React components is held entirely within the MainSection components. The ajax call to retrieve the data is in MainSection, which then updates the state
+
+
+
 # React/Flux Tutorial
 
 React is a view renderer. That is all.
@@ -17,7 +25,9 @@ Again, the source. Good as gold with these prior examples.
 
 ### JSX
 
+It's a cross between Javascript and XML. It ALMOST looks like HTML.
 {/* This is how you comment in JSX */}
+In JSX, "class" is ```className```.
 
 
 ### ```React.createClass({})```
@@ -26,7 +36,11 @@ This method creates a React component for you. When you
 
 ### ```render```
 
-This method is the mo
+This method is the one essential method within a React component. It can return either Javascript or JSX. We have it set to return JSX in our app because that's just the easiest way to do it. That's why they put it in.
+It can return one DOM object (assuming you're using JSX, like us), but you can nest other DOM objects inside it. If you try to return two sibling objects without a container, you will get an error.
+
+Unless you put an open parens on the first line of the return statement, 
+Invoked whenever this.props changes for the component (and maybe some other times). Otherwise, you may have to re-render manually, which we do in the MainSection component when the intial Ajax request for data returns.
 
 ### ```getInitialState```
 
@@ -34,6 +48,7 @@ This method is the mo
 
 ### ```componentWillUnmount```
 
+### ```setState```
 
 ## Gulp
 
