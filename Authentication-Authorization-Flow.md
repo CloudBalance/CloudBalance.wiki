@@ -21,6 +21,10 @@ The second part of the process is requesting access tokens from the 3rd party re
 
 If a database were to exist, then upon signup, we would want to have the user authorize the application and then store either the __authorization code__ or __access token and refresh token__. Then, upon login, we would use the saved credentials to request access tokens for the session.
 
+###Client Key and Secrets
+
+The __*/auth*__ directory contains a __*/secrets*__ folder that is used to store the client keys and secrets. Each 3rd party OAuth flow references a __'X.secret'__ file that stores their client key and secret. Refer to each specific API wiki on how to make the '.secret' file.
+
 ###Saving Access Tokens
 
 Currently, in the callback function of each 3rd party authorization flow, a function called `tokenSaverMaker' in the __auth-helper.js__ file is used to save the access token to the browser client.
