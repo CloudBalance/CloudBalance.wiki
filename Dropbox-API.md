@@ -19,7 +19,13 @@ The authorization flow looks the following:
     - 'What type of files does your app need access to?'
      + 'All file types'
  3. Specify the name of the app, accept the terms of service, and create the app.
- 4. Create the **dropbox.secret** file using the App key and App secret that are generated:
+ 4. Add the following urls to the OAuth redirect URIs:
+   - https://localhost:8000/auth/dropbox
+   - https://localhost:8000/auth/dropbox/callback
+   - <domain name>/auth/dropbox
+   - <domain name>/auth/dropbox/callback
+ 5. (Optional) Disallow **implicit grant**
+ 6. Create the **dropbox.secret** file using the App key and App secret that are generated:
 
 ```
 module.exports = {
