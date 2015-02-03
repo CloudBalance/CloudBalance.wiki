@@ -4,7 +4,18 @@ So check it.  Here are the basics, where you should being if you were to take up
 
 If you haven't done anything with React before, skip this section for now. Come back after going through some of the tutorial materials below. Here are a few basic explanations about the front end of our app that should be helpful.
 
-State for the React components is held entirely within the MainSection components. The ajax call to retrieve the data is in MainSection, which then updates the state
+This is our structure of React components
+* App
+** Header
+** MainSection
+*** Search
+*** Dropbox
+*** Google
+** Footer
+
+
+
+State (```this.state```) for the React components is held entirely within the MainSection components. The ajax call to retrieve the data is in MainSection, which then updates the state just in MainSection.  Then, the MainSection passes the data along as a property (```this.props```) to the Dropbox and Google components. In turn, these components pass along their property data, item by item, in an array of list items with File components within them.
 
 
 
