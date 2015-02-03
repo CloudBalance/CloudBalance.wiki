@@ -23,4 +23,8 @@ If a database were to exist, then upon signup, we would want to have the user au
 
 ###<a name="googledrive"></a>Google Drive Authorization
 
+Go to [[Google Drive API|Google Drive API]] for more information.
+
 ###<a name="dropbox"></a>Dropbox Authorization
+
+Go to [[Dropbox API|Dropbox API]] for more information.
