@@ -21,6 +21,12 @@ The second part of the process is requesting access tokens from the 3rd party re
 
 If a database were to exist, then upon signup, we would want to have the user authorize the application and then store either the __authorization code__ or __access token and refresh token__. Then, upon login, we would use the saved credentials to request access tokens for the session.
 
+###Saving Access Tokens
+
+Currently, in the callback function of each 3rd party authorization flow, a function called `tokenSaverMaker' in the __auth-helper.js__ file is used to save the access token to the browser client.
+
+`tokenSaverMaker` is a function that dynamically generates a html page with a script that saves the token in [sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window.sessionStorage) and then sets the window.location of the browser in order to redirect the client. We chain together 3rd party authorizations in this way. Once an access token has been saved, we immediately redirect to initiate the next 3rd party authorization process. After saving the final 3rd party access token, we redirect to the home page '/'.
+
 ###<a name="googledrive"></a>Google Drive Authorization
 
 Go to [[Google Drive API|Google Drive API]] for more information.
