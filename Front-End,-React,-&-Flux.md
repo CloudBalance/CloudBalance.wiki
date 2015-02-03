@@ -7,13 +7,21 @@ If you haven't done anything with React before, skip this section for now. Come 
 This is our structure of React components
 
 .App
+
 ..Header
+
 ..MainSection
+
 ...Search
+
 ...Dropbox
+
 ....File(s)
+
 ...Google
+
 ....File(s)
+
 ..Footer
 
 
