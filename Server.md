@@ -31,6 +31,10 @@ The **API** folder contains the code that the browser client uses to interact wi
 
 The router in this folder handles all urls going to __*/api/**__.
 
+Currently, we are one v1 of our own api, so the api calls should go to __*/api/1/**__.
+
+The router handling v1 of our api is stored in __*/server/api/1*__.
+
 For more information, go to a more specific wiki.
 
 List of 3rd party APIs:
@@ -50,6 +54,10 @@ For more information, go to the [[Authorization|Authentication/Authorization Flo
 The **ExternalAPI** contains code to abstract the 3rd party API requests. It may be possible to replace these files with pre-built 3rd party libraries, but any time you want to execute requests to the resource providers, put your code in here.
 
 This code is required by the [API](#api) router for use with the client-server api routing.
+
+The structure of externalAPI follows these rules:
+ - each 3rd party API has its own folder.
+ - the name of the API file is '\<3rd-party-name\>-api-v\<version-number\>.js' where the \<version-number\> is the version number of the 3rd party API.
 
 ####<a name="secrets"></a>Secrets
 
