@@ -5,9 +5,11 @@ So check it.  Here are the basics, where you should being if you were to take up
 If you haven't done anything with React before, skip this section for now. Come back after going through some of the tutorial materials below. Here are a few basic explanations about the front end of our app that should be helpful.
 
 This is our structure of React components
-* App
-** Header
-** MainSection
+.
++-- App
+
+|   +-- Header
+|   +--MainSection
 *** Search
 *** Dropbox
 *** Google
