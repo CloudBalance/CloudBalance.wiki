@@ -1,0 +1,3 @@
+1. If you seem to have an older version of the files, open up the terminal and make sure gulp watch is still running
+2. If you get an 'invalid credentials' error, log back into Drive and Dropbox
+3. If your console is displaying 'program.js: 19987', instead of 'main.js: 19987', and when you click on it you are taken to a new page instead of the code: refresh the page a few times, make sure nodemon and gulp watch are still working. 
