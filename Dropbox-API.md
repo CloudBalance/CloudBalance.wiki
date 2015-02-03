@@ -10,3 +10,27 @@ The authorization flow looks the following:
 
 ##Dropbox API
 
+The Dropbox API is an abstraction over the Dropbox [Core API HTTP](https://www.dropbox.com/developers/core/docs) interface. The following functions are currently available:
+ + [getFileDirectory](#getfiledirectory)
+ + [getFileDirectories](#getfiledirectories)
+ + [getUserInfo](#getuserinfo)
+
+In order to use any of the functions, the access token needs to be passed in as the last parameter.
+
+####<a name="getfiledirectory"></a>getFileDirectory(path, accessToken)
+
+This function is a straight abstraction over [/metadata](https://www.dropbox.com/developers/core/docs#metadata) in the Core API. 
+
+####<a name="getfiledirectories"></a>getFileDirectories(path, depth, accessToken)
+
+This function uses `getFileDirectory` to retrieve all files and sub-directories starting from __path__.
+
+The __depth__ parameter specifies the breadth of the retrieval and must be equal to or greater than -1. 
+
+A __depth__ of **0** retrieves the contents of the specified __path__ but does not retrieve any of the contents of the folders at __path__. 
+
+A __depth__ of **-1** retrieves all the contents of all sub-directories.
+
+####<a name="getuserinfo"></a>getUserInfo(accessToken)
+
+This function is a straight abstraction over [/account/info](https://www.dropbox.com/developers/core/docs#account-info) in the Core API. 
